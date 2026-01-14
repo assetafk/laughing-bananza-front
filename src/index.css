@@ -1,18 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  * {
+    @apply border-gray-700;
+  }
+  
   body {
-    @apply antialiased;
+    @apply antialiased bg-[#0f1419] text-white;
+    font-family: 'Inter', system-ui, sans-serif;
+    min-height: 100vh;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans;
   }
 }
 
 @layer components {
-  /* Дополнительные компонентные стили можно добавить здесь */
+  .dashboard-card {
+    @apply bg-[#1e1e1e] border border-[#2d2d2d] rounded-lg p-6 transition-all duration-200;
+  }
+  
+  .dashboard-card:hover {
+    @apply border-[#3d3d3d] shadow-lg;
+    transform: translateY(-2px);
+  }
+  
+  .section-title {
+    @apply text-3xl font-semibold text-white mb-2;
+  }
+  
+  .section-description {
+    @apply text-gray-400 text-lg mb-8;
+  }
 }
 
 @layer utilities {
-  /* Дополнительные утилиты можно добавить здесь */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
 }
 

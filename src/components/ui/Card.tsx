@@ -14,15 +14,15 @@ export const Card: React.FC<CardProps> = ({
   footer,
 }) => {
   return (
-    <div className={`bg-white rounded-lg shadow-md overflow-hidden ${className}`}>
+    <div className={`dashboard-card ${className}`}>
       {title && (
-        <div className="px-6 py-4 border-b border-gray-200">
-          <h3 className="text-lg font-semibold text-gray-900">{title}</h3>
+        <div className="px-6 py-4 border-b border-[#2d2d2d]">
+          <h3 className="text-lg font-semibold text-white">{title}</h3>
         </div>
       )}
-      <div className="px-6 py-4">{children}</div>
+      <div className="px-6 py-4 text-gray-300">{children}</div>
       {footer && (
-        <div className="px-6 py-4 border-t border-gray-200 bg-gray-50">
+        <div className="px-6 py-4 border-t border-[#2d2d2d] bg-[#252525]">
           {footer}
         </div>
       )}

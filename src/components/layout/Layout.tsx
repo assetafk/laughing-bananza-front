@@ -1,5 +1,5 @@
 import React from 'react';
-import { Header } from './Header';
+import { Sidebar } from './Sidebar';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -7,10 +7,12 @@ interface LayoutProps {
 
 export const Layout: React.FC<LayoutProps> = ({ children }) => {
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Header />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        {children}
+    <div className="min-h-screen bg-[#0f1419] flex">
+      <Sidebar />
+      <main className="flex-1 ml-64">
+        <div className="p-8">
+          {children}
+        </div>
       </main>
     </div>
   );

@@ -50,25 +50,25 @@ export const Modal: React.FC<ModalProps> = ({
       <div className="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
         {/* Overlay */}
         <div
-          className="fixed inset-0 transition-opacity bg-gray-500 bg-opacity-75"
+          className="fixed inset-0 transition-opacity bg-black/80 backdrop-blur-sm"
           aria-hidden="true"
         />
 
         {/* Modal panel */}
         <div
           className={`
-            inline-block align-bottom bg-white rounded-lg text-left overflow-hidden shadow-xl
+            inline-block align-bottom dashboard-card text-left overflow-hidden shadow-xl
             transform transition-all sm:my-8 sm:align-middle w-full ${sizeStyles[size]}
           `}
           onClick={(e) => e.stopPropagation()}
         >
           {/* Header */}
           {title && (
-            <div className="px-6 py-4 border-b border-gray-200 flex items-center justify-between">
-              <h3 className="text-lg font-semibold text-gray-900">{title}</h3>
+            <div className="px-6 py-4 border-b border-[#2d2d2d] flex items-center justify-between">
+              <h3 className="text-lg font-semibold text-white">{title}</h3>
               <button
                 onClick={onClose}
-                className="text-gray-400 hover:text-gray-500 focus:outline-none"
+                className="text-gray-400 hover:text-white focus:outline-none transition-colors duration-200"
               >
                 <span className="sr-only">Закрыть</span>
                 <svg
@@ -89,7 +89,7 @@ export const Modal: React.FC<ModalProps> = ({
           )}
 
           {/* Content */}
-          <div className="px-6 py-4">{children}</div>
+          <div className="px-6 py-4 text-gray-300">{children}</div>
         </div>
       </div>
     </div>
