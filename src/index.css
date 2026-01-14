@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  /* Дополнительные компонентные стили можно добавить здесь */
+}
+
+@layer utilities {
+  /* Дополнительные утилиты можно добавить здесь */
+}
+
