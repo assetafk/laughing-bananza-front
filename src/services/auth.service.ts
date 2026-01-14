@@ -12,7 +12,7 @@ export const authService = {
       API_ENDPOINTS.AUTH.LOGIN,
       credentials
     );
-    const { accessToken, refreshToken, user } = response.data.data;
+    const { accessToken, refreshToken } = response.data.data;
     
     // Сохраняем токены
     setToken(accessToken);
@@ -31,7 +31,7 @@ export const authService = {
       API_ENDPOINTS.AUTH.REGISTER,
       data
     );
-    const { accessToken, refreshToken, user } = response.data.data;
+    const { accessToken, refreshToken } = response.data.data;
     
     // Сохраняем токены
     setToken(accessToken);
@@ -64,7 +64,7 @@ export const authService = {
     const response = await api.post<ApiResponse<AuthResponse>>(
       API_ENDPOINTS.AUTH.REFRESH
     );
-    const { accessToken, refreshToken, user } = response.data.data;
+    const { accessToken, refreshToken } = response.data.data;
     
     // Сохраняем новые токены
     setToken(accessToken);

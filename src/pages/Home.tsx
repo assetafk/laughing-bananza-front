@@ -201,6 +201,7 @@ export const Home: React.FC = () => {
             </div>
           </Card>
         </div>
+        </div>
       </div>
     </Layout>
   );
